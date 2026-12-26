@@ -1,6 +1,6 @@
 cask "agentawake" do
-  version "1.0.9"
-  sha256 "cb5525646b027a0101d855c1d17ff843bd05e708d4f599c919893e080467601d"
+  version "1.1.0"
+  sha256 "9319202b206d4828882b873e1ad763d484367478670835272bafe32f6e6be2bd"
 
   url "https://github.com/SyncEdge/agentawake-releases/releases/download/v#{version}/AgentAwake-#{version}.dmg"
   name "AgentAwake"
